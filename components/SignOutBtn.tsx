@@ -3,6 +3,7 @@
 import React from "react";
 import { Button } from "./ui/button";
 import { logOut } from "@/actions/logout";
+import { LogOut } from "lucide-react";
 
 export default function SignOutBtn() {
   const handleSignOut = async () => {
@@ -10,8 +11,12 @@ export default function SignOutBtn() {
     window.location.reload();
   };
   return (
-    <Button variant={"destructive"} onClick={handleSignOut}>
-      Sign Out
+    <Button
+      variant={"outline"}
+      className="flex items-center justify-start w-full gap-2 py-4"
+      onClick={handleSignOut}
+    >
+      <LogOut /> Sign Out
     </Button>
   );
 }
